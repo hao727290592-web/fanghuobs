@@ -1,0 +1,191 @@
+/* ==========================================
+   Design Tokens - AI防火塔智能布点
+   Generated from MasterGo DSL
+   ========================================== */
+
+:root {
+  /* === 颜色系统 Colors === */
+  /* paint_2:071 - 背景渐变 */
+  --bg-gradient-start: #FFFFFF;
+  --bg-gradient-end: #020617;
+
+  /* paint_2:077 - 面板背景 (半透明深色) */
+  --panel-bg: rgba(15, 23, 42, 0.6);
+  /* paint_2:079 - 面板边框 (淡蓝色透明) */
+  --panel-border: rgba(56, 189, 248, 0.2);
+  /* paint_2:188 - Header/Footer 背景 */
+  --header-bg: rgba(2, 6, 23, 0.8);
+  /* paint_2:190 - Header/Footer 分割线 */
+  --header-border: #1E293B;
+
+  /* paint_2:077 - 状态栏面板背景 */
+  --status-panel-bg: rgba(15, 23, 42, 0.6);
+
+  /* === 主色调 === */
+  /* paint_2:153 - 主色调 (天蓝色) */
+  --color-primary: #38BDF8;
+  /* paint_2:231 - 主色调变体 */
+  --color-primary-alt: #0EA5E9;
+
+  /* paint_2:554 - 标题渐变 */
+  --color-title-start: #60A5FA;
+  --color-title-end: #67E8F9;
+
+  /* paint_2:356 - 激活态背景 */
+  --color-active-bg: rgba(14, 165, 233, 0.15);
+  /* paint_2:358 - 激活态边框 */
+  --color-active-border: rgba(14, 165, 233, 0.5);
+  /* paint_2:609 - 激活态边框2 */
+  --color-active-border-2: rgba(56, 189, 248, 0.6);
+
+  /* paint_2:536 - 输入框背景 */
+  --color-input-bg: #0F172A;
+
+  /* === 功能色 === */
+  /* paint_2:114 - 删除/清除 */
+  --color-danger: #F66055;
+  /* paint_2:290 - 警告/卡口 */
+  --color-warning: #FF5722;
+  /* paint_2:301 - 橙色 */
+  --color-orange: #F97316;
+  /* paint_2:312 - 绿色/森林 */
+  --color-success: #9DD19F;
+  /* paint_2:323 - 蓝色/信号塔 */
+  --color-info: #2196F3;
+  /* paint_2:416 - 品红/监测点 */
+  --color-magenta: #E91E63;
+  /* paint_2:419 - 蓝色/勾选 */
+  --color-checkbox: #2563EB;
+  /* paint_2:448 - 浅绿/矩形 */
+  --color-light-green: #A5D7A7;
+  /* paint_2:586 - 搜索背景 */
+  --color-search-bg: #409EFF;
+  /* paint_2:559 - 图标蓝 */
+  --color-icon-blue: #60A5FA;
+  /* paint_2:557 - 图标蓝色背景 */
+  --color-icon-bg-blue: rgba(59, 130, 246, 0.2);
+
+  /* === 中性色 === */
+  /* paint_2:226 - 较亮文字 */
+  --color-text-bright: #E2E8F0;
+  /* paint_2:095 - 正常文字 (主要工具栏文字) */
+  --color-text-primary: #CBD5E1;
+  /* paint_2:216 - 次级文字 */
+  --color-text-secondary: #94A3B8;
+  /* paint_2:208 - 次级2 */
+  --color-text-tertiary: #64748B;
+  /* paint_2:204 - 较暗文字 */
+  --color-text-muted: #475569;
+  /* paint_2:124 - 分割线 */
+  --color-divider: #334155;
+  /* paint_2:086 - 吸附色块 */
+  --color-snap: #D8D8D8;
+  /* paint_2:425 - 白色 */
+  --color-white: #FFFFFF;
+
+  /* paint_2:372 - 按钮背景 */
+  --color-btn-bg: rgba(30, 41, 59, 0.5);
+  /* paint_2:331 - Panel Header 背景 */
+  --color-panel-header-bg: rgba(15, 23, 42, 0.4);
+  /* paint_2:333 - Panel Header 渐变边框 */
+  --color-panel-header-border: linear-gradient(101deg, rgba(166, 224, 252, 0.5) 1%, rgba(40, 59, 79, 0.5) 98%);
+  /* paint_2:266 - 右侧面板边框 */
+  --color-right-panel-border: rgba(56, 189, 248, 0.2);
+
+  /* === 字体 Typography === */
+  /* font_2:093 - 12px Medium */
+  --font-ui-sm: 12px;
+  --font-ui-sm-line: 16px;
+  /* font_2:280 - 14px Medium */
+  --font-ui-md: 14px;
+  --font-ui-md-line: 20px;
+  /* font_2:552 - 20px Medium 标题 */
+  --font-title-lg: 20px;
+  --font-title-lg-line: 28px;
+  /* font_2:431 - 16px Bold (Alimama ShuHeiTi) */
+  --font-number: 16px;
+  --font-number-line: 16px;
+  /* font_2:214 - 12px Regular */
+  --font-status: 12px;
+  --font-status-line: 16px;
+  /* font_2:199 - 10px Regular */
+  --font-xs: 10px;
+  --font-xs-line: 16px;
+  /* font_2:542 - 14px Medium (placeholder) */
+  --font-placeholder: 14px;
+
+  --font-family-primary: 'PingFang SC', 'Alibaba PuHuiTi 2.0', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-family-title: 'PingFang SC', 'Alimama ShuHeiTi', 'Alibaba PuHuiTi 2.0', -apple-system, sans-serif;
+
+  /* === 圆角 Border Radius === */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 9999px;
+
+  /* === 效果 Effects === */
+  /* effect_2:081 - 导航毛玻璃 */
+  --effect-nav-blur: backdrop-filter: blur(12px);
+  /* effect_2:098 - 面板毛玻璃 */
+  --effect-panel-blur: backdrop-filter: blur(12px);
+  /* effect_2:192 - Footer 毛玻璃 */
+  --effect-footer-blur: backdrop-filter: blur(4px);
+  /* effect_2:360 - 激活按钮效果 */
+  --effect-active-glow: inset 0px 0px 15px 1px rgba(14, 165, 233, 0.3), 0px 0px 10px 0px rgba(14, 165, 233, 0.2);
+  /* effect_2:561 - Logo 发光 */
+  --effect-logo-glow: 0px 0px 10px 0px rgba(59, 130, 246, 0.5);
+  /* effect_2:292 - 图例发光 */
+  --effect-legend-glow: 0px 0px 8px 0px rgba(168, 85, 247, 0.8);
+  /* effect_2:303 - 道路阴影 */
+  --effect-road-glow: 0px 0px 5px 0px rgba(249, 115, 22, 0.8);
+  /* effect_2:326 - 图层控制面板阴影 */
+  --effect-layer-shadow: inset 7px 11px 17px -5px rgba(64, 158, 255, 0.3), -8px -5px 10px 0px rgba(64, 158, 255, 0.2);
+  /* effect_2:269 - 图例面板阴影 */
+  --effect-legend-shadow: inset 7px 11px 17px -5px rgba(64, 158, 255, 0.3), -8px -5px 10px 0px rgba(64, 158, 255, 0.2);
+
+  /* === 布局 Layout === */
+  --canvas-width: 1920px;
+  --canvas-height: 1080px;
+  --header-height: 64px;
+  --footer-height: 40px;
+  --sidebar-width: 192px;
+  --right-sidebar-width: 288px;
+}
+
+/* === 全局样式 === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--font-family-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: linear-gradient(to bottom, var(--bg-gradient-start), var(--bg-gradient-end));
+  color: var(--color-text-primary);
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  color: inherit;
+}
+
+input {
+  border: none;
+  outline: none;
+  background: none;
+  font-family: inherit;
+  color: inherit;
+}
